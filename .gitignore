@@ -1,0 +1,10 @@
+# GİZLİ: soru metinleri, cevap anahtarı ve model cevapları yalnızca HF gated dataset'te
+sorular.csv
+sorular_kontam.csv
+sonuclar.csv
+kontam/sonuclar.csv
+*.jsonl
+*.pdf
+# anahtarlar
+*_key.txt
+.env
