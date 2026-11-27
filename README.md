@@ -1,5 +1,7 @@
 # Diferansiyel Denklemler Benchmark
 
+**NEXA Fellowship · Week 4 · Kutay Necdet Şen**
+
 Diferansiyel denklemler dersinin notlarından hazırlanan, cevabı tek bir sayı olan **153 soruluk** bir benchmark ve **10 dil modelinin** bu benchmark'taki sonuçları.
 
 > 🔒 **Sorular gizli, skorlar açık.** Soru metinleri, cevap anahtarı ve model cevapları bu repoda yok. Hepsi Hugging Face'teki gated dataset'te (erişim isteği ve manuel onayla açılıyor): **https://huggingface.co/datasets/007Kutay/dd-benchmark**
@@ -81,9 +83,9 @@ Week 3'te tek bir soruyla yapılan karşılaştırmada çoğu model tam puan ald
 | *gemini-3.5-flash (54 soru)* | *98,1* | *98,1* | – | *100* | *100* | *94,1* | *98,1* | – | – | *1* |
 | *gemini-4-hydrogen (28 soru)* | *100* | *100* | – | *100* | *100* | *100* | *100* | – | – | *0* |
 
-![İnsan ve AI soruları](grafikler/dogruluk_model_kaynak.png)
-![Zorluk ve kategori](grafikler/dogruluk_zorluk_isi.png)
-![Doğruluk ve süre](grafikler/dogruluk_maliyet.png)
+![İnsan ve AI soruları](dogruluk_model_kaynak.png)
+![Zorluk ve kategori](dogruluk_zorluk_isi.png)
+![Doğruluk ve süre](dogruluk_maliyet.png)
 
 ### Yorum
 
@@ -156,7 +158,7 @@ Ayrıntılar için: [KULLANIM.md](KULLANIM.md)
 |---|---|
 | `run_benchmark.py` | Modelleri OpenAI uyumlu API ile aynı koşulda koşar, yarıda kalırsa kaldığı yerden devam eder |
 | `score.py` | Ham çıktıları kodla puanlar, tabloları ve grafikleri üretir |
-| `grafikler/` | Sonuç grafikleri |
+| `dogruluk_*.png` | Sonuç grafikleri |
 | ~~`sorular.csv`~~, ~~`sonuclar.csv`~~ | **Gizli.** Yalnızca HF gated dataset'te. `sonuclar.csv` model cevaplarını içerdiği için cevap anahtarını açığa çıkarır, bu yüzden repoya konmadı. |
 
 **Bu makaleden faydalandım:** *An LLM benchmark is only useful for as long as it's hard* (DEV Community). Makaledeki "skor, soruların eğitim verisine sızmasıyla şişer" fikrinden yola çıkarak kontaminasyon testini yaptım: ders kitabından gelen soruları yeniden yazınca bazı modellerin doğruluğu düştü.
