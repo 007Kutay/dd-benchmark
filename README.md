@@ -1,7 +1,5 @@
 # Diferansiyel Denklemler Benchmark
 
-**NEXA Fellowship · Week 4 · Kutay Necdet Şen**
-
 Diferansiyel denklemler dersinin notlarından hazırlanan, cevabı tek bir sayı olan **153 soruluk** bir benchmark ve **10 dil modelinin** bu benchmark'taki sonuçları.
 
 > 🔒 **Sorular gizli, skorlar açık.** Soru metinleri, cevap anahtarı ve model cevapları bu repoda yok. Hepsi Hugging Face'teki gated dataset'te (erişim isteği ve manuel onayla açılıyor): **https://huggingface.co/datasets/007Kutay/dd-benchmark**
